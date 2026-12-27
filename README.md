@@ -152,4 +152,4 @@ Rapports : [Northbridge](NORTHBRIDGE_REPORT.md), [Westhaven](WESTHAVEN_MEMO.md).
 3. Ouvrir [analysis_starter.ipynb](analysis_starter.ipynb) dans Google Colab, téléverser `measurements_raw.csv` et `fiji_results.csv`, puis « Tout exécuter ».
 
 ## 12. Assistance utilisée
-Claude (Anthropic) : explications pas à pas (Git, Fiji, Python), proposition et adaptation du code, aide à la formulation des interprétations, plan et brouillon de ce README. ChatGPT : aide ponctuelle.
+Claude (Anthropic) : proposition et adaptation du code, aide à la formulation et l'organisation des résultats obtenus . ChatGPT : aide ponctuelle.
